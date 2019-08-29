@@ -11,6 +11,6 @@ What if we return to the roots:
 * [[there is no programs]]
 * [[data is alive entity]]
 * [[async actor model]]
-* all data objects have [[unified interface]] both for data representation and execution
+* all data objects have [[uniform interface]] both for data representation and execution
 
 [[Install]]
