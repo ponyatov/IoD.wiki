@@ -14,3 +14,7 @@ class Frame:
         # nested elements = vector = stack = queue
         self.nest = []
 ```
+* **type** field indicated every object type in runtime. Not all languages has an ability to track object classes (C++), so this field is required to be implemented obviously as data field for portability. Many languages has predefined word `type` so it should be renamed to `typ` (in Python we don't renamed it to be compatible with [[PLY]] parser library).
+* **val** scalar value for any primitive _data type of implementation language_, the text [[String]] is mostly universal data type
+
+The pair of `<type:value>` or `<T:V>` in short is the simplest text form to identify and represent any data object. 
