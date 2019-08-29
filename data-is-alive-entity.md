@@ -1,1 +1,1 @@
-**To compute some subclass of data must be executable** in some [[execution context]] provided by
+**To compute some subclass of data must be executable** in some [[execution context]] provided by the IoD virtual machine and execution environment where it runs (host OS, hardware, networking infrastructure, implementation language runtime and libraries).
