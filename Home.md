@@ -8,7 +8,7 @@ The opposite side is made for mostly primitive bitbanging machines, can do zilli
 
 What if we return to the roots:
 * [[all is data]]
-* [[there is no programs]]
+* [[there is no programs]] /except [[metaL]]/
 * [[data is alive entity]]
 * [[async actor model]]
 * all data objects have [[uniform interface]] both for data representation and execution
