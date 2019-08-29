@@ -10,3 +10,6 @@ What if we return to the roots:
 * [[all is data]]
 * [[there is no programs]]
 * [[data is alive entity]]
+
+
+[[Install]]
