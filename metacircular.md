@@ -8,4 +8,14 @@ This metacircular model can serve for multiple tasks:
 * self-bootstrapping new versions from older ones
 * integration testing for software development functionality
 
+```py
+## metacircular.py
+# IoD metacircular implementation
 
+from IoD import *
+
+IoD = VM('IoD') ; print IoD
+```
+```
+<IoD.VM instance at 0x7f469e30d200>
+```
