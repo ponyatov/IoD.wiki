@@ -11,7 +11,8 @@ class Symbol(Primitive): pass
 class Number(Primitive): pass
 ```
 * Data [[Container]]s can behave differently depending on the use context.\
-As an example, [[Vector]] can be computed to a new vector has the same size and structure by executing every of its element. Contrary, the same Vector can be executed by list computation in Lisp model semantics, where the first element treated as a function gots the rest of list as argument(s), and computation result is a returned data.
+As an example, [[Vector]] can be computed to a new vector has the same size and structure by executing every of its element. Contrary, the same Vector can be executed by list computation in Lisp model 
+semantics, where the first element treated as a function gots the rest of list as argument(s), and computation result is a returned data.
 ```py
 class Container(Frame): pass
 
@@ -34,3 +35,4 @@ class VM(Active): pass
 class Cmd(Active): pass
 class Seq(Active,Vector): pass
 ```
+* [[Meta]] represents metadata: the data about data -- classes and types, software system components, configuration, database schemes,..
