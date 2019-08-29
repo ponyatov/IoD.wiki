@@ -1,6 +1,6 @@
 github: https://github.com/ponyatov/IoD
 
-What will be if we totally remove humans off the Internet and leave it alone? How it will change, what architecture and technology shift will appear, and how can we use these changes in nowadays?
+What will be if we totally remove humans off the Internet and leave it alone? How it will change as global computing platform, what architecture and technology shift will appear, and how can we use these changes in nowadays?
 
 Definitely, the current Internet has done from the texts for humans. If you see most used protocol RFCs, most of them are textbased. You got text request, parse it, run a program all of them written only in text programming languages, yet next time serialize the result to text HTML and send it back to be processed as text the next another time.
 
