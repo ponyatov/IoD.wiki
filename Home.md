@@ -4,7 +4,7 @@ What will be if we totally remove humans off the Internet and leave it alone? Ho
 
 Definitely, the current Internet has done from the texts for humans. If you see most used protocol RFCs, most of them are textbased. You got text request, parse it, run a program all of them written only in text programming languages, yet next time serialize the result to text HTML and send it back to be processed as text the next another time.
 
-The opposite side is made for mostly primitive bitbanging machines, can do zillions elementary operations in a second, and transfer binary blob areas very fast. The data itself, I mean _domain data_, is a second citizen a digital world.
+The opposite side is made for mostly primitive bitbanging machines, can do zillions elementary operations in a second, and transfer binary blob areas very fast. The data itself, I mean _domain data_, is a second citizen in a digital world.
 
 What if we return to the roots:
 * [[all is data]]
