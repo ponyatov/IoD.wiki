@@ -1,6 +1,6 @@
 **To compute some subclass of data must be executable** in some [[execution context]] provided by the IoD virtual machine and execution environment where it runs (host OS, hardware, networking infrastructure, implementation language runtime and libraries).
 
-* Any and every data is executable.
+* **Any and every data is executable** for [[uniformity|uniform interface]].
 * [[Primitive]] unattributed objects compute to itself while executing.
 ```py
 class Primitive(Frame):
