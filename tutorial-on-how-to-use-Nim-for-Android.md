@@ -114,6 +114,7 @@ ponyatov@debian:~/IoD$ find droid/app/src/main/res/mipmap*/
 droid/app/src/main/res/mipmap-mdpi/
 droid/app/src/main/res/mipmap-mdpi/triangle.png
 ```
+![](triangle.png)
 
 `droid/app/src/main/AndroidManifest.xml`
 ```
