@@ -102,3 +102,24 @@ ponyatov@debian:~/IoD$ nimble init droid
 https://github.com/ponyatov/IoD/blob/a7ba7342a1b7a36abb9bfafc94fd0a5cf2e51d63/droid/droid.nimble
 
 Next, go to [nimx](https://github.com/yglukhov/nimx) project trying to steal some hints on NDK-bound build:
+
+### Some Android project tunes
+
+#### Application logo
+
+I took only 64x64 free logo, and removed hi-res
+
+```
+ponyatov@debian:~/IoD$ find droid/app/src/main/res/mipmap*/
+droid/app/src/main/res/mipmap-mdpi/
+droid/app/src/main/res/mipmap-mdpi/triangle.png
+```
+
+`droid/app/src/main/AndroidManifest.xml`
+```
+    <application
+        android:icon="@mipmap/triangle"
+        <!--        android:roundIcon="@mipmap/ic_launcher_round"-->
+```
+
+```
