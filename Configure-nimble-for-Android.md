@@ -26,3 +26,4 @@ Downloading https://github.com/yglukhov/jnim using git
    Building droid/droid using cpp backend
 ```
 
+### [[nimble automation for Android]]
