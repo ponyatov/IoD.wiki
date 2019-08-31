@@ -15,7 +15,7 @@ What if we return to the roots:
 
 [[Install]]
 
-# Implementations
+# implementations
 
 * Python3 + Flask
 * Android NDK + Nim
