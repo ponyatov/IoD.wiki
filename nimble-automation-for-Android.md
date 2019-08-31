@@ -12,4 +12,6 @@ task droid, "generate source code for Android SDK project":
   echo("Hello World!")
 ```
 
-
+When you run `nimble droid` from the command line, a lot of complex things can be done automatically, you can write a very complex building system using [nimscript](https://nim-lang.org/docs/nims.html). The most important thing we must is Nim compiler configuring before build:
+```nimble
+```
