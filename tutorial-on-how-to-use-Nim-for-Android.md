@@ -98,3 +98,7 @@ ponyatov@debian:~/IoD$ nimble init droid
     Answer: 
    Success: Package droid created successfully
 ```
+
+https://github.com/ponyatov/IoD/blob/a7ba7342a1b7a36abb9bfafc94fd0a5cf2e51d63/droid/droid.nimble
+
+Next, go to [nimx](https://github.com/yglukhov/nimx) project trying to steal some hints on NDK-bound build:
