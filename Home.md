@@ -14,3 +14,10 @@ What if we return to the roots:
 * all data objects have [[uniform interface]] both for data representation and execution
 
 [[Install]]
+
+# Implementations
+
+* Python3 + Flask
+* Android NDK + Nim
+  * [[tutorial on how to use Nim for Android]]
+
