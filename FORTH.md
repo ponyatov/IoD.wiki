@@ -14,6 +14,8 @@ That's all the language. FORTH is no-syntax language. When you send a command st
 
 Factically, there are no any special control and definition structures in a language. All standard FORTH words which do flow control in a program, just the same words as words you define yourself.
 
+Due to shared stack usage, you write programs using [concatenative programming paradigm](https://en.wikipedia.org/wiki/Concatenative_programming_language): you define new executable words by using existing ones.
+
 ### Links to dive
 
 * https://www.forth.com/starting-forth/
