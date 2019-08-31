@@ -27,3 +27,24 @@ task droid, "generate source code for Android SDK project":
     # switch to next nimble command
     setCommand "build"
 ```
+After you run `nimble droid` you'll get translated .cpp files in your Android Studio project, but they will not be included in build:
+```
+ponyatov@debian:~/IoD/droid$ nimble droid
+  Executing task droid in /home/ponyatov/IoD/droid/droid.nimble
+  Verifying dependencies for droid@0.0.1
+      Info: Dependency on https://github.com/yglukhov/android@any version already satisfied
+  Verifying dependencies for android@0.1.0
+      Info: Dependency on jnim@any version already satisfied
+  Verifying dependencies for jnim@0.5.0
+   Building droid/droid using cpp backend
+```
+```
+ponyatov@debian:~/IoD/droid$ ls -la app/src/main/cpp/
+-rw-r--r-- 1 ponyatov ponyatov   1702 Aug 31 09:36 CMakeLists.txt
+-rw-r--r-- 1 ponyatov ponyatov   1823 Aug 31 17:41 droid.json
+-rw-r--r-- 1 ponyatov ponyatov   4379 Aug 31 17:41 droid.nim.cpp
+-rw-r--r-- 1 ponyatov ponyatov   2636 Aug 31 17:41 droidpkg7submodule.nim.cpp
+-rw-r--r-- 1 ponyatov ponyatov    269 Aug 31 09:36 native-lib.cpp
+-rw-r--r-- 1 ponyatov ponyatov   4463 Aug 31 17:41 stdlib_io.nim.cpp
+-rw-r--r-- 1 ponyatov ponyatov 228139 Aug 31 17:41 stdlib_system.nim.cpp
+```
