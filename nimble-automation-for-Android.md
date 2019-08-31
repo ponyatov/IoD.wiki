@@ -52,9 +52,6 @@ ponyatov@debian:~/IoD/droid$ ls -la app/src/main/cpp/
 Also, we should include generated files in `.gitignore`. It is not needed if you want to provide generated source on GitHub, so anybody can build your project without Nim install.
 ```gitignore
 # .gitignore
-droid.json
-droid.nim.cpp
-droidpkg7submodule.nim.cpp
-stdlib_io.nim.cpp
-stdlib_system.nim.cpp
+*.json
+*.nim.cpp
 ```
