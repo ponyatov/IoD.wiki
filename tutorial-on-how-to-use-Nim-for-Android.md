@@ -3,6 +3,9 @@
 * https://forum.nim-lang.org/t/5152
 * https://forum.nim-lang.org/t/2670
 
+### About
+
+
 ## What's next after creating demo C++ NDK project?
 
 ### Check all toolchain is ready for work
