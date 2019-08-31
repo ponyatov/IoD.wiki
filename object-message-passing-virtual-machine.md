@@ -2,4 +2,4 @@
   * the best video intro to using Squeak: https://www.youtube.com/playlist?list=PL6601A198DF14788D \
 watch this to understand the idea of the live object system and programming by sending messages between isolated objects (actors).
 * Self
-  * https://www.youtube.com/watch?v=Ox5P7QyL774
+  * [Self: The Movie;](https://www.youtube.com/watch?v=Ox5P7QyL774)
