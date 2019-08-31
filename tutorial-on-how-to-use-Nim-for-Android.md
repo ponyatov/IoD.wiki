@@ -2,6 +2,8 @@
 
 * https://forum.nim-lang.org/t/5152
 * https://forum.nim-lang.org/t/2670
+* https://github.com/yglukhov/nimx
+* https://github.com/OnsetGame/falcon
 
 ### About
 
