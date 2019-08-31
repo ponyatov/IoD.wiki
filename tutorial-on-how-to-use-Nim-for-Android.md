@@ -7,7 +7,7 @@
 
 ### About
 
-What we want here? I'm going to write a **tutorial on using Nim in Android development**, by making some lite [[object & message passing virtual machine]] with [[FORTH]]-like command-line interface.
+What we want here? I'm going to write a **tutorial on using Nim in Android development**, by making some lite [[object message passing virtual machine]] with [[FORTH]]-like command-line interface.
 
 Why it is important? Nim is a very perspective programming language targets on embedded development, and in generic programming in place of Python and C++. Yes, it can beat C++ due to its metaprogramming facilities, and using C(++) code generation (*) for second stage _compilation_. Due to C(++) _translation_ Nim is able to integrate with any software environment using any C (cross-)compiler does not matter what platform you want to try.
 
