@@ -57,3 +57,44 @@ ponyatov@debian:~$ which cmake
 /home/ponyatov/Android/Sdk/cmake/3.10.2.4988404/bin/cmake
 ```
 
+### Create nimble project:
+```
+ponyatov@debian:~/IoD$ ls droid/
+app  build.gradle  gradle  gradle.properties  gradlew  gradlew.bat  IoD.iml  local.properties  settings.gradle
+ponyatov@debian:~/IoD$ nimble create droid
+  Executing task create in /home/ponyatov/IoD/IoD.nimble
+     Error: Could not find task create in /home/ponyatov/IoD/IoD.nimble
+      Hint: Run `nimble --help` and/or `nimble tasks` for a list of possible commands.
+ponyatov@debian:~/IoD$ nimble init droid
+      Info: Package initialisation requires info which could not be inferred.
+        ... Default values are shown in square brackets, press
+        ... enter to use them.
+      Using "droid" for new package name
+      Using "Dmitry Ponyatov" for new package author
+      Using "src" for new package source directory
+    Prompt: Package type?
+        ... Library - provides functionality for other packages.
+        ... Binary  - produces an executable for the end-user.
+        ... Hybrid  - combination of library and binary
+        ... For more information see https://goo.gl/cm2RX5
+     Select Cycle with 'Tab', 'Enter' when done
+    Answer: hybrid
+    Prompt: Initial version of package? [0.1.0]
+    Answer: 0.0.1
+    Prompt: Package description? [A new awesome nimble package]
+    Answer: IoD implementation for Android NDK
+    Prompt: Package License?
+        ... This should ideally be a valid SPDX identifier. See https://spdx.org/licenses/.
+     Select Cycle with 'Tab', 'Enter' when done
+    Answer: MIT
+    Prompt: Package Backend?
+        ... c    - Compile using C backend.
+        ... cpp  - Compile using C++ backend.
+        ... objc - Compile using Objective-C backend.
+        ... js   - Compile using JavaScript backend.
+     Select Cycle with 'Tab', 'Enter' when done
+    Answer: cpp
+    Prompt: Lowest supported Nim version? [0.20.2]
+    Answer: 
+   Success: Package droid created successfully
+```
