@@ -8,4 +8,5 @@ All data inherited from the base uniform [[Frame]] class, implements [[uniform i
 
 Every and any data entity is 
 * executable, 
-* non-scalar, 
+* non-scalar
+  * for example, you can add measurement units for numbers treating them as CAD dimensions
