@@ -15,6 +15,8 @@ Why it is important? Nim is a very perspective programming language targets on e
 
 ## What's next after creating demo C++ NDK project?
 
+First, I created NDK project in `~/IoD/droid` directory using Studio C++ Project wizard.
+
 ### Check all toolchain is ready for work
 
 * Nim part
