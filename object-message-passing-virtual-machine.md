@@ -4,3 +4,4 @@ watch this to understand the idea of the live object system and programming by s
 * **Self**
   * [Self: The Movie;](https://www.youtube.com/watch?v=Ox5P7QyL774)
 * **Actor programming model**
+  * https://www.youtube.com/watch?v=7erJ1DV_Tlo
