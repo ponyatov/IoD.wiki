@@ -110,9 +110,9 @@ backend       = "cpp"
 requires "https://github.com/yglukhov/android"
 ```
 
-External dependencies for the project must be installed:
+External dependencies for the project will be installed on build:
 ```
-ponyatov@debian:~/IoD/droid$ nimble install
+ponyatov@debian:~/IoD/droid$ nimble build
   Verifying dependencies for droid@0.0.1
  Installing https://github.com/yglukhov/android@any version
 Downloading https://github.com/yglukhov/android using git
@@ -124,9 +124,7 @@ Downloading https://github.com/yglukhov/jnim using git
    Success: jnim installed successfully.
  Installing android@0.1.0
    Success: android installed successfully.
- Installing droid@0.0.1
    Building droid/droid using cpp backend
-   Success: droid installed successfully.
 ```
 
 ### Some Android project tunes
