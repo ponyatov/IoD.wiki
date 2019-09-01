@@ -58,6 +58,19 @@ ponyatov@debian:~/IoD/droid$ ls -la app/src/main/cpp/
 -rw-r--r-- 1 ponyatov ponyatov 228139 Aug 31 17:41 stdlib_system.nim.cpp
 ```
 
+To force Android NDK includes these generated files into a build, we must add a section to `CMakeLists.txt`:
+```cmake
+add_library( # Integrate source code generated externally by Nim language translator
+        nim-lib
+
+        # Sets the library as a shared library.
+        SHARED
+
+        # Provides a relative path to your source file(s).
+        droid.nim.cpp droidpkg7submodule.nim.cpp
+        stdlib_io.nim.cpp stdlib_system.nim.cpp )
+```
+
 Also, we should include generated files in `.gitignore`. It is not needed if you want to provide generated source on GitHub, so anybody can build your project without Nim install.
 ```gitignore
 # .gitignore
