@@ -54,4 +54,5 @@ Also, we should include generated files in `.gitignore`. It is not needed if you
 # .gitignore
 *.json
 *.nim.cpp
+nimbase.h
 ```
