@@ -20,7 +20,6 @@ const home = getEnv("HOME")
 const cwd  = getCurrentDir()
 const cpp  = cwd & "/app/src/main/cpp" # project /cpp
 
-# const nimbase = "https://raw.githubusercontent.com/nim-lang/csources/master/c_code/nimbase.h"
 const nimbase = home & "/.choosenim/toolchains/nim-" & NimVersion & "/c_code/nimbase.h"
 
 task droid, "generate source code for Android SDK project":
